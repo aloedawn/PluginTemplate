@@ -19,7 +19,7 @@ pluginMainClass=MainClass   # 메인 클래스 이름
 mcVersion=26.1.2            # Paper API 버전
 mcApiVersion=26.1           # plugin.yml api-version
 
-ktVersion=2.3.20            # Kotlin
+ktVersion=2.5.0             # Kotlin
 javaVersion=25              # JDK toolchain
 ```
 
