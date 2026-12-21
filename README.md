@@ -38,3 +38,9 @@ javaVersion=25              # JDK toolchain
 ./gradlew shadowJar
 # → build/libs/<pluginName>-<version>.jar
 ```
+
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+See [LICENSE-SCOPE.md](LICENSE-SCOPE.md) for third-party and upstream exclusions.
